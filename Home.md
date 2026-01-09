@@ -12,7 +12,7 @@ Welcome to the Magic-Garden-Automation-Bot wiki!
 
 ## Documentation
 * [[Installation]] - How to set up the bot (EXE or Python).
-* [[Auto-Buy-Guide]] - How to configure the infinite shop loop.
+* [Auto‐Buy‐Guide](https://github.com/CyberSphinxxx/Magic-Garden-Automation-Bot/wiki/Auto%E2%80%90Buy%E2%80%90Guide) - How to configure the infinite shop loop
 * [[Troubleshooting]] - Solutions for common issues like scaling or crashes.
 
 ## Support
