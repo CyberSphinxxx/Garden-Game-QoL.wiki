@@ -11,8 +11,8 @@ Welcome to the Magic-Garden-Automation-Bot wiki!
 * **Safety First:** Uses random delays and human-like movement to avoid detection.
 
 ## Documentation
-* [[Installation Guide]] - How to set up the bot (EXE or Python).
-* [[Auto Buy Guide]] - How to configure the infinite shop loop.
+* [[Installation]] - How to set up the bot (EXE or Python).
+* [[Auto-Buy-Guide]] - How to configure the infinite shop loop.
 * [[Troubleshooting]] - Solutions for common issues like scaling or crashes.
 
 ## Support
